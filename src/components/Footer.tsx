@@ -30,6 +30,7 @@ export default function Footer() {
       <div className="footer-line">
         <span>© {new Date().getFullYear()} Affetto Arquitetura e Design</span>
         <span>Cynthia Oliveira &amp; Daniela Ricci</span>
+        <span style={{ opacity: 0.6 }}>Desenvolvido por <b>MarcosLab</b></span>
       </div>
       <div className="footer-word" aria-hidden="true">affetto</div>
     </footer>
