@@ -7,3 +7,5 @@ next-env.d.ts
 # ferramentas locais
 .claude/
 .specify/
+
+dev.log
